@@ -1,0 +1,293 @@
+/*
+ * Cores da Bandeira Italiana:
+ * Verde: #008C45
+ * Branco: #FFFFFF
+ * Vermelho: #CD212A
+ */
+
+/* Reset básico e fontes */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cores da bandeira para texto */
+.green-text { color: #008C45; }
+.red-text { color: #CD212A; }
+.white-text { color: #FFFFFF; } 
+
+
+/* --- Header (Hero Section) - CONFIGURAÇÃO FINAL COM IMAGENS (pizza.jpg e forno.jpg) --- */
+.hero {
+    /* Múltiplas Imagens de Fundo: Overlay escuro, Imagem da Pizza, Imagem do Forno */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), /* Camada escura para contraste do texto */
+        url('pizza.jpg'), /* Imagem da pizza */
+        url('forno.jpg'); /* Imagem do forno a lenha */
+    
+    /* Repetição, Posição e Tamanho para cada imagem */
+    background-repeat: no-repeat, no-repeat, no-repeat; 
+    
+    background-position: center center, /* Overlay */
+                         bottom left,   /* Pizza (canto inferior esquerdo) */
+                         center center; /* Forno (centro da imagem principal) */
+                         
+    background-size: cover,         /* Overlay */
+                     400px auto,    /* Tamanho da pizza (ajuste se precisar) */
+                     cover;         /* Forno (preenche toda a área) */
+
+    color: #FFFFFF; /* Cor do texto no header */
+    text-align: center;
+    padding: 120px 20px; 
+    height: 60vh; /* Altura do cabeçalho */
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8em; 
+    margin-bottom: 5px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9); /* Sombra intensa para destaque */
+    letter-spacing: 2px; 
+}
+
+.hero-content h2 {
+    font-weight: 400;
+    font-size: 1.6em; 
+    margin-top: 0;
+    padding-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #008C45; 
+    color: #FFFFFF;
+    padding: 15px 30px; 
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px; 
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+}
+
+.cta-button:hover {
+    background-color: #005f33; 
+    transform: translateY(-2px); 
+}
+
+
+/* --- Barra de Navegação --- */
+nav {
+    background-color: #FFFFFF; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); 
+    padding: 10px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 15px 20px;
+    display: block;
+    font-weight: 700;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #FFFFFF; 
+    background-color: #CD212A; 
+    border-radius: 5px;
+}
+
+.pedir-btn {
+    background-color: #CD212A;
+    color: #FFFFFF !important;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-left: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.pedir-btn:hover {
+    background-color: #a81a20;
+}
+
+/* --- Conteúdo Geral e Seções --- */
+.content-section, .menu-section {
+    padding: 60px 10%; 
+    text-align: center;
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em; 
+    color: #008C45; 
+    margin-bottom: 40px;
+    border-bottom: 2px solid #CD212A; 
+    padding-bottom: 10px;
+    display: inline-block; 
+}
+
+/* --- Galeria de Imagens Sugestivas (pizza e forno repetidas) --- */
+.image-gallery {
+    display: flex;
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    margin-top: 40px;
+}
+
+.gallery-item {
+    width: 45%; 
+    min-width: 300px; 
+    padding: 20px;
+    background-color: #FFFFFF;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); 
+    border-radius: 10px; 
+    text-align: center;
+    transition: transform 0.3s ease; 
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px); 
+}
+
+.gallery-item p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.gallery-img { 
+    width: 100%;
+    max-width: 400px; 
+    height: auto;
+    border-radius: 8px;
+    display: block; 
+    margin: 0 auto; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Menu Destaque (Cards) --- */
+.menu-section {
+    background-color: #e9e9e9;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.menu-section .section-title {
+    color: #CD212A; 
+    border-bottom-color: #008C45; 
+}
+
+.menu-card {
+    background-color: #FFFFFF;
+    border-top: 5px solid; 
+    padding: 25px; 
+    margin: 20px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    width: 28%; 
+    min-width: 280px; 
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    vertical-align: top; 
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card h4 {
+    margin-top: 0;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.menu-card p {
+    font-size: 0.95em;
+    color: #666;
+}
+
+/* Definindo a cor da borda de cada card */
+.menu-card:nth-child(2) { border-color: #008C45; } 
+.menu-card:nth-child(3) { border-color: #CD212A; } 
+.menu-card:nth-child(4) { border-color: #008C45; } 
+
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: #f4f4f4;
+    text-align: center;
+    padding: 25px 0; 
+    font-size: 0.85em;
+    border-top: 5px solid #CD212A; 
+}
+
+/* --- Media Queries para Responsividade --- */
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 3em;
+    }
+    .menu-card {
+        width: 45%; 
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 50vh; 
+        padding: 80px 10px;
+        background-size: cover, 300px auto, cover; 
+    }
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+    nav ul {
+        flex-direction: column; 
+    }
+    .pedir-btn {
+        margin: 10px auto;
+        width: fit-content; 
+    }
+
+    .image-gallery {
+        flex-direction: column; 
+        gap: 20px;
+    }
+    .gallery-item {
+        width: 90%; 
+        min-width: unset; 
+    }
+
+    .menu-card {
+        width: 90%; 
+        margin: 15px auto;
+        min-width: unset;
+    }
+}

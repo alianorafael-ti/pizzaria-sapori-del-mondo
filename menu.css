@@ -1,0 +1,136 @@
+/* Este CSS lida especificamente com a apresentação e layout dos itens de menu */
+
+/* -- Geral do Menu -- */
+.menu-content-section {
+    padding: 40px 10%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid; /* A cor da borda será definida pelo .green-text ou .red-text no HTML */
+    text-align: left;
+}
+
+/* -- Itens do Cardápio (Menu Card) -- */
+.menu-item-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed #ccc; /* Linha pontilhada separando itens */
+    padding: 15px 0;
+    transition: background-color 0.2s;
+}
+
+.menu-item-card:last-of-type {
+    border-bottom: none; /* Remove a linha do último item de cada categoria */
+}
+
+.menu-item-card:hover {
+    background-color: #f9f9f9; /* Fundo suave no hover */
+}
+
+.item-details h4 {
+    margin: 0;
+    font-size: 1.3em;
+    color: #333;
+}
+
+.item-details p {
+    margin: 5px 0 0 0;
+    color: #666;
+    font-size: 0.95em;
+    font-style: italic;
+}
+
+.item-price {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.4em;
+    color: #CD212A; /* Preço em vermelho para destaque */
+    min-width: 90px; /* Garante que o preço tenha espaço */
+    text-align: right;
+}
+
+
+/* -- Índice de Categorias (Links Rápidos) -- */
+.menu-index {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.index-item {
+    text-decoration: none;
+    background-color: #FFFFFF;
+    color: #008C45; /* Cor verde para os links do índice */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 0.9em;
+    transition: background-color 0.3s, color 0.3s;
+    border: 1px solid #008C45;
+}
+
+.index-item:hover {
+    background-color: #008C45;
+    color: #FFFFFF;
+}
+
+/* -- Estilo da Navegação Ativa -- */
+.active-menu a {
+    background-color: #CD212A; /* Cor de destaque diferente (vermelho) para mostrar a página ativa */
+    color: #FFFFFF !important;
+    border-radius: 5px;
+}
+
+/* --- Media Queries (Responsividade) --- */
+@media (max-width: 768px) {
+    .menu-content-section {
+        padding: 20px 5%;
+    }
+    
+    .category-title {
+        font-size: 1.8em;
+        margin-top: 30px;
+    }
+    
+    .menu-item-card {
+        flex-direction: column; /* Pilha itens em telas menores */
+        align-items: flex-start;
+        padding: 10px 0;
+    }
+    
+    .item-price {
+        font-size: 1.2em;
+        margin-top: 5px;
+        min-width: unset;
+        text-align: left;
+        align-self: flex-end; /* Move o preço para a direita */
+    }
+    
+    .item-details h4 {
+        font-size: 1.2em;
+    }
+    
+    .menu-index {
+        gap: 10px;
+        padding: 15px;
+    }
+    
+    .index-item {
+        width: 100%; /* Ocupa a largura total para melhor clique */
+        text-align: center;
+    }
+}

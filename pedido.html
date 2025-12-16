@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça seu Pedido - Sapori del Mondo</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="pedido.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Seu Pedido na <span class="green-text">Sapori</span> <span class="red-text">del</span> Mondo</h1>
+        <h2>Monte sua experiência e cadastre-se para futuras entregas rápidas.</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html#sobre">Nossa História</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li class="active-pedido"><a href="pedido.html" class="pedir-btn">FAÇA SEU PEDIDO!</a></li>
+        </ul>
+    </nav>
+
+    <main class="pedido-content">
+        
+        <form id="orderForm">
+            <section class="form-section cadastro-entrega">
+                <h3 class="section-title red-text">1. Dados e Entrega</h3>
+                
+                <div class="input-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    
+                    <label for="telefone">Telefone (DDD + Número):</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                    
+                    <label for="email">E-mail (Para cadastro futuro):</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="input-group">
+                    <label for="cep">CEP para Cálculo da Taxa:</label>
+                    <input type="text" id="cep" name="cep" placeholder="00000-000" required>
+                    
+                    <label for="endereco">Rua e Número:</label>
+                    <input type="text" id="endereco" name="endereco" placeholder="Rua Itália, 123" required>
+                    
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" name="bairro" required>
+
+                    <label for="complemento">Complemento/Referência:</label>
+                    <input type="text" id="complemento" name="complemento">
+                </div>
+                
+            </section>
+
+            <section class="form-section item-selection">
+                <h3 class="section-title green-text">2. Escolha Seus Sabores</h3>
+                
+                <fieldset class="menu-group">
+                    <legend>🍕 Pizzas Grandes (R$ 68,00)</legend>
+                    <div class="item-list">
+                        <label><input type="checkbox" name="pizza" value="68.00" class="item-input"> Rota do Ouro</label>
+                        <label><input type="checkbox" name="pizza" value="68.00" class="item-input"> Mar Mediterrâneo</label>
+                        <label><input type="checkbox" name="pizza" value="68.00" class="item-input"> Andes Picante</label>
+                        <label><input type="checkbox" name="pizza" value="55.00" class="item-input"> Margherita (R$ 55,00)</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="menu-group">
+                    <legend>🥤 Bebidas</legend>
+                    <div class="item-list">
+                        <label><input type="number" name="bebida_suco" value="0" min="0" data-price="12.00" class="item-input-qty"> Suco Laranja (R$ 12,00)</label>
+                        <label><input type="number" name="bebida_refri" value="0" min="0" data-price="7.00" class="item-input-qty"> Refrigerante Lata (R$ 7,00)</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="menu-group">
+                    <legend>🥐 Esfihas / Brotos</legend>
+                    <div class="item-list">
+                        <label><input type="number" name="esfiha_carne" value="0" min="0" data-price="8.00" class="item-input-qty"> Esfiha Carne (R$ 8,00)</label>
+                        <label><input type="number" name="broto_chocolate" value="0" min="0" data-price="35.00" class="item-input-qty"> Broto Chocolate (R$ 35,00)</label>
+                    </div>
+                </fieldset>
+            </section>
+
+            <section class="form-section resumo-pagamento">
+                <h3 class="section-title red-text">3. Resumo e Finalização</h3>
+                
+                <div class="resumo-box">
+                    <p>Subtotal do Pedido: <span id="subtotal" class="value green-text">R$ 0,00</span></p>
+                    <p>Taxa de Entrega: <span id="taxa-entrega" class="value red-text">R$ 0,00</span></p>
+                    <hr>
+                    <h4>Total a Pagar: <span id="total-pagar" class="value red-text total-large">R$ 0,00</span></h4>
+                </div>
+                
+                <div class="input-group">
+                    <label for="pagamento">Método de Pagamento:</label>
+                    <select id="pagamento" name="pagamento" required>
+                        <option value="">Selecione...</option>
+                        <option value="cartao_maquina">Cartão de Crédito/Débito (Máquina)</option>
+                        <option value="pix">PIX</option>
+                        <option value="dinheiro">Dinheiro (Preciso de troco)</option>
+                    </select>
+                    
+                    <label for="observacoes">Observações (Sem cebola, troco para, etc.):</label>
+                    <textarea id="observacoes" name="observacoes" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="cta-button final-button">FINALIZAR PEDIDO</button>
+                <p class="aviso">*Ao finalizar, o resumo será enviado para o WhatsApp da pizzaria.</p>
+            </section>
+        </form>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Pizzaria Sapori del Mondo. Todos os direitos reservados. | Contato: (11) 98765-4321 | Email: contato@saporidelmondo.com</p>
+    </footer>
+
+    <script src="pedido.js"></script> 
+
+</body>
+</html>

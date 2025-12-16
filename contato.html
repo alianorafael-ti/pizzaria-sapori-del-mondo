@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato & Localização - Sapori del Mondo</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="contato.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Fale Conosco na <span class="green-text">Sapori</span> <span class="red-text">del</span> Mondo</h1>
+        <h2>Dúvidas, sugestões, reservas ou apenas um olá.</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html#sobre">Nossa História</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li class="active-contact"><a href="contato.html">Contato</a></li>
+            <li><a href="pedido.html" class="pedir-btn">FAÇA SEU PEDIDO!</a></li>
+        </ul>
+    </nav>
+
+    <main class="contato-content">
+        
+        <section class="contact-grid">
+            
+            <div class="contact-form">
+                <h3 class="form-title red-text">Envie sua Mensagem</h3>
+                <form action="submit_form.php" method="POST">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="assunto">Assunto:</label>
+                    <select id="assunto" name="assunto">
+                        <option value="duvida">Dúvida Geral</option>
+                        <option value="reserva">Reserva de Mesa</option>
+                        <option value="feedback">Feedback / Sugestão</option>
+                        <option value="trabalhe">Trabalhe Conosco</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+                    <button type="submit" class="cta-button">Enviar Mensagem</button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <h3 class="info-title green-text">Detalhes e Horários</h3>
+
+                <div class="info-block">
+                    <h4>Localização</h4>
+                    <p>Rua Itália, 1234 - Bairro Mundial<br>CEP: 12345-678 - Cidade Exemplo, SP</p>
+                </div>
+                
+                <div class="info-block">
+                    <h4>Telefone & E-mail</h4>
+                    <p>
+                        Telefone: <span class="red-text">(11) 98765-4321</span><br>
+                        E-mail: contato@saporidelmondo.com
+                    </p>
+                </div>
+
+                <div class="info-block">
+                    <h4>Horário de Funcionamento</h4>
+                    <p>
+                        Terça a Quinta: 18:00h às 23:00h<br>
+                        Sexta e Sábado: 18:00h às 00:00h<br>
+                        Domingo: 17:00h às 22:00h<br>
+                        <span class="green-text">Segunda-feira: Fechado</span>
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="map-section">
+            <h3 class="map-title red-text">Onde nos Encontrar</h3>
+            
+            <div class="google-map-placeholder">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.6735583229756!2d-46.39249142529506!3d-23.58016496228208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6f888cba55e7%3A0xe7a2b982ac60485a!2sCentro%20de%20Forma%C3%A7%C3%A3o%20Cultural%20Cidade%20Tiradentes!5e0!3m2!1spt-BR!2sbr!4v1765907579771!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer>
+        <p>© 2025 Pizzaria Sapori del Mondo. Todos os direitos reservados. | Contato: (11) 98765-4321 | Email: contato@saporidelmondo.com</p>
+    </footer>
+
+</body>
+</html>
